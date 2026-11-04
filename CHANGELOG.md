@@ -1,1 +1,2 @@
 - 2026-11-04: Optimize page loading speed
+- 2026-11-04: Refactor event registration form
