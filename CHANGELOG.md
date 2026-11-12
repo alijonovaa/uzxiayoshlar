@@ -4,3 +4,4 @@
 - 2026-11-06: Update news and articles section
 - 2026-11-10: Update news and articles section
 - 2026-11-10: Update news and articles section
+- 2026-11-12: Fix minor navigation styles
