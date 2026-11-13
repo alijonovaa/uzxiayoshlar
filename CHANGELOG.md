@@ -6,3 +6,4 @@
 - 2026-11-10: Update news and articles section
 - 2026-11-12: Fix minor navigation styles
 - 2026-11-12: Optimize page loading speed
+- 2026-11-13: Update news and articles section
