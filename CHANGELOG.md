@@ -14,3 +14,4 @@
 - 2026-11-23: Improve responsive layout on mobile
 - 2026-11-23: Refactor event registration form
 - 2026-11-27: Fix minor navigation styles
+- 2026-11-27: Refactor event registration form
