@@ -19,3 +19,4 @@
 - 2026-12-02: Improve responsive layout on mobile
 - 2026-12-02: Optimize page loading speed
 - 2026-12-03: Optimize page loading speed
+- 2026-12-04: Refactor event registration form
