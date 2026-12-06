@@ -21,3 +21,4 @@
 - 2026-12-03: Optimize page loading speed
 - 2026-12-04: Refactor event registration form
 - 2026-12-04: Optimize page loading speed
+- 2026-12-06: Update news and articles section
