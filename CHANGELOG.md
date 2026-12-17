@@ -33,3 +33,4 @@
 - 2026-12-15: Refactor event registration form
 - 2026-12-16: Refactor event registration form
 - 2026-12-16: Improve responsive layout on mobile
+- 2026-12-17: Fix minor navigation styles
