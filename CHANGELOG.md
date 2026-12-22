@@ -38,3 +38,4 @@
 - 2026-12-19: Refactor event registration form
 - 2026-12-20: Optimize page loading speed
 - 2026-12-22: Fix minor navigation styles
+- 2026-12-22: Improve responsive layout on mobile
