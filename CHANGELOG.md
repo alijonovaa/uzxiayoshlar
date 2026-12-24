@@ -41,3 +41,4 @@
 - 2026-12-22: Improve responsive layout on mobile
 - 2026-12-23: Update youth platform UI components
 - 2026-12-24: Refactor event registration form
+- 2026-12-24: Update news and articles section
